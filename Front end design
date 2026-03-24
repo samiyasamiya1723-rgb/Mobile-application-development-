@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobile Frontend</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+        }
+
+        header {
+            background: #007bff;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        .menu {
+            display: none;
+            background: #333;
+        }
+
+        .menu a {
+            display: block;
+            color: white;
+            padding: 10px;
+            text-decoration: none;
+        }
+
+        .menu a:hover {
+            background: #575757;
+        }
+
+        .btn {
+            background: #007bff;
+            color: white;
+            padding: 10px;
+            border: none;
+            width: 100%;
+        }
+
+        .container {
+            padding: 15px;
+        }
+
+        @media (min-width: 600px) {
+            .menu {
+                display: block;
+            }
+
+            .btn {
+                display: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>My Mobile Website</h2>
+</header>
+
+<button class="btn" onclick="toggleMenu()">☰ Menu</button>
+
+<div class="menu" id="menu">
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+</div>
+
+<div class="container">
+    <h3>Welcome</h3>
+    <p>This is a mobile-friendly front-end design.</p>
+</div>
+
+<script>
+function toggleMenu() {
+    var x = document.getElementById("menu");
+    if (x.style.display === "block") {
+        x.style.display = "none";
+    } else {
+        x.style.display = "block";
+    }
+}
+</script>
+
+</body>
+</html>
